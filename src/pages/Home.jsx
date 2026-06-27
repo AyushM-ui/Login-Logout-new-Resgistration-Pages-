@@ -16,7 +16,7 @@ function Home({ user }) {
       <div className="auth-card auth-card--home">
         <div className="auth-header">
           <h1>Hello, {displayName}</h1>
-          <p>Welcome to Firebase Authentication</p>
+          <p>succesfully logged in !</p>
         </div>
 
         <div className="user-info">
